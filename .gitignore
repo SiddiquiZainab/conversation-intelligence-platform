@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and secrets
+credentials/
+token.json
+credentials.json
+*.pem
+*.key
+*service-account*.json
+
+# Private recordings and transcripts
+recordings/
+uploads/
+transcripts/
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary audio files
+founder_transcriber/temp_audio/
+*.flac
+*.ogg
+*.opus
+*.webm
+*.mp4
